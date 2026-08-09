@@ -1,0 +1,24 @@
+{
+  "name": "mdclip",
+  "version": "2.1.0",
+  "description": "Single-context-menu Chrome extension that copies selected text or readable page content as clean Markdown.",
+  "main": "background.js",
+  "scripts": {
+    "test": "node --check background.js && node --check content.js && node --check tests/extractor.test.js && node tests/extractor.test.js"
+  },
+  "keywords": [
+    "chrome-extension",
+    "markdown",
+    "clipper",
+    "readability"
+  ],
+  "author": "itolkien",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "jsdom": "^30.0.1",
+    "turndown": "^7.2.4",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}
